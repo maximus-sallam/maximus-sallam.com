@@ -408,7 +408,7 @@
     .credentials { display:flex; flex-wrap:wrap; gap:8px; margin-top:48px; margin-left:calc(25% + clamp(21px, 5.2vw, 75px)); }
     .credential { padding:10px 12px; border:1px solid #4a4944; font:11px/1.2 "IBM Plex Mono",monospace; color:#cfccc4; }
 
-    .principles { padding:clamp(80px, 12vw, 150px) clamp(24px, 7vw, 110px); }
+    .principles { padding:clamp(80px, 12vw, 150px) 0; }
     .principles-grid { display:grid; grid-template-columns:1.2fr 1fr 1fr; border-top:1px solid var(--line); margin-top:60px; }
     .principle { padding:30px 28px 30px 0; border-right:1px solid var(--line); }
     .principle + .principle { padding-left:28px; }
@@ -816,8 +816,13 @@
       </section>
 
     <section class="principles" data-page="systems" aria-labelledby="principles-title">
-      <div class="section-no">Repository case files</div>
-      <h2 id="principles-title">Small tools, exact problems.</h2>
+      <header class="section-head reveal">
+        <div class="section-no">Repository case files</div>
+        <div>
+          <h2 id="principles-title">Small tools, exact problems.</h2>
+          <p class="lede">Six public repositories, each written to solve one defined problem, and stop there.</p>
+        </div>
+      </header>
       <div class="research-ledger">
         <article class="research-row reveal"><div class="project-index">Python</div><h3>Dorothy</h3><p>The original M1 voice system combines speech recognition, NLTK dialogue and Google WaveNet speech synthesis, the software layer later integrated with M2’s Raspberry Pi and Arduino-driven articulation. <a class="repo-link repo-own-line" href="https://github.com/maximus-sallam/Dorothy" target="_blank" rel="noopener">View repository</a></p></article>
         <article class="research-row reveal"><div class="project-index">Python</div><h3>HiveOverlord</h3><p>A controlled-network C2 lab with agent registration, hostname and tag identification, centralized task assignment, persistent IDs and automatic re-registration after server-state loss. <a class="repo-link repo-own-line" href="https://github.com/maximus-sallam/HiveOverlord" target="_blank" rel="noopener">View repository</a></p></article>
@@ -829,7 +834,7 @@
     </section>
 
     <section class="dorothy vd" id="dorothy" data-page="dorothy" aria-labelledby="dorothy-title">
-        <div class="meta">Research lineage</div>
+        <div class="section-no">Research lineage</div>
         <h2 id="dorothy-title">Dorothy</h2>
         <p class="lede">A robotics build from 2021: a Python conversational system driving a 3D-printed animatronic head, its eyes and mouth moving in time with its speech.</p>
         <div class="vd-stats"><div class="stat"><b>16</b><span>Servos, eyes &amp; mouth</span></div><div class="stat"><b>2</b><span>Arduino controllers</span></div><div class="stat"><b>2</b><span>Adafruit PWM drivers</span></div><div class="stat"><b>8 GB</b><span>Raspberry Pi 4, control unit</span></div></div>
