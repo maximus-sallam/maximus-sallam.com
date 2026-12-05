@@ -615,7 +615,6 @@
       <a href="#dorothy" data-route="dorothy">Dorothy</a>
       <a href="#work" data-route="work">Work</a>
       <a href="#trajectory" data-route="trajectory">Trajectory</a>
-      <a href="#profile" data-route="profile">Profile</a>
       <a href="#notary" data-route="notary">Notary</a>
       <a href="#contact" data-route="contact">Contact</a>
     </div>
@@ -933,52 +932,6 @@
       </div>
     </section>
 
-    <section class="profile-page" id="profile" data-page="profile" aria-labelledby="profile-title">
-      <header class="section-head reveal">
-        <div class="section-no">05 / Personal chapters</div>
-        <div>
-          <h2 id="profile-title">What the résumé leaves out.</h2>
-          <p class="lede">The technical work sits inside a broader life shaped by military service, self-directed learning, caregiving, making and an insistence on understanding how things work.</p>
-        </div>
-      </header>
-      <div class="profile-intro">
-        <aside class="profile-aside reveal">
-          <h3>Current roles</h3>
-          <p>Not a single-title life. Engineering research runs alongside practical service and care work.</p>
-          <div class="role-list">
-            <div><span>ZebraFlux, Inc.</span><span>CTO</span></div>
-            <div><span>Wayne County</span><span>Notary Public</span></div>
-            <div><span>Uber</span><span>Driver</span></div>
-            <div><span>Home</span><span>Caregiver</span></div>
-          </div>
-        </aside>
-        <div>
-          <article class="chapter reveal">
-            <div class="meta">Making & learning</div>
-            <h3>Technology is the hobby as much as the profession.</h3>
-            <p>Robotics, 3D printing and computing are parts of the same hands-on practice: study the system, build the mechanism, test it under constraints and revise what fails.</p>
-            <p>Outside that work, the recurring interests are space, gaming, shooting, hunting, DIY construction and reading. Learning is the reason for reading, not a separate pastime from the work.</p>
-            <div class="interest-list" aria-label="Interests">
-              <span>Robotics & 3D printing</span><span>Computing & emerging technology</span><span>Space</span><span>Gaming</span><span>Shooting & hunting</span><span>DIY construction</span><span>Reading to learn</span><span>Machine intelligence</span>
-            </div>
-          </article>
-          <article class="chapter reveal">
-            <div class="meta">Mental health</div>
-            <h3>Diagnosis changed the interpretation, not the history.</h3>
-            <p>I learned in 2022 that I have bipolar disorder. Earlier diagnoses included seasonal affective disorder, ADHD and emotional impairment. A bipolar diagnosis had been suggested before; I rejected it because I believed my behavior was reactionary and would stabilize if I were no longer antagonized. I was wrong.</p>
-            <p>I also believe I may be on the autism spectrum, though I have not explored that professionally. Devon Price’s <cite>Unmasking Autism</cite> opened my eyes to the possibility. That is a personal understanding, not a professional diagnosis.</p>
-            <p>Over the years I have developed strong skills for addressing and resolving mental-health-related issues quickly, without causing undue stress to others.</p>
-          </article>
-          <article class="chapter reveal">
-            <div class="meta">Service, education & direction</div>
-            <h3>From CBRN field work to machine intelligence.</h3>
-            <p>Service as a U.S. Army CBRN Defense Specialist was followed by environmental work, solar and construction, technical training, enterprise security consulting and nine years in production Linux infrastructure.</p>
-            <p>At Henry Ford College, I completed an Associate in General Studies magna cum laude in 2022 and continue toward an AAS in CIS, Cybersecurity. Dorothy M2 began there as the ENGR-130 final project. The current line extends that physical build into a computational theory of coupled cognition.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="principles" data-page="work" aria-labelledby="principles-title">
       <div class="section-no">04 / Repository case files</div>
       <h2 id="principles-title">Small tools, exact problems.</h2>
@@ -1094,7 +1047,7 @@
       var routeLinks = document.querySelectorAll('[data-route]');
       var pages = document.querySelectorAll('[data-page]');
       var reveals = document.querySelectorAll('.reveal');
-      var routes = ['overview', 'zebraflux', 'systems', 'dorothy', 'work', 'trajectory', 'profile', 'notary', 'contact'];
+      var routes = ['overview', 'zebraflux', 'systems', 'dorothy', 'work', 'trajectory', 'notary', 'contact'];
       var currentRoute = '';
 
       function getRoute() {
