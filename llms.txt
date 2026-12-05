@@ -1,0 +1,32 @@
+# Maximus Sallam
+
+> Personal website of Maximus Sallam: U.S. Army veteran, systems engineer, roboticist, and AI researcher in Dearborn Heights, Michigan. Founder and CTO of ZebraFlux, Inc.
+
+The site is a single-page application. Each view below is a section of the same document, reached by its anchor.
+
+## Pages
+
+- [Overview](https://maximus-sallam.com/): Introduction, personal statement, and the life behind the work.
+- [ZebraFlux](https://maximus-sallam.com/#zebraflux): The company, its services, and the ZebraFlux AI Character Engine.
+- [Projects](https://maximus-sallam.com/#systems): Selected technical work and public repositories.
+- [Dorothy](https://maximus-sallam.com/#dorothy): The Dorothy robotics research lineage.
+- [Career](https://maximus-sallam.com/#work): The full career record, from component-level electronics repair to production Linux and machine intelligence research.
+- [Trajectory](https://maximus-sallam.com/#trajectory): Direction, education, and credentials, including substitute teaching and law enforcement in progress.
+- [Notary](https://maximus-sallam.com/#notary): Mobile notary services in Wayne County, Michigan, with services and pricing.
+- [Contact](https://maximus-sallam.com/#contact): Contact information and the notary appointment form.
+
+## Résumés
+
+- [ML/AI résumé (PDF)](https://maximus-sallam.com/resumes/maximus-sallam-resume-ml-ai.pdf)
+- [System administration résumé (PDF)](https://maximus-sallam.com/resumes/maximus-sallam-resume-sysadmin.pdf)
+- [Law enforcement résumé (PDF)](https://maximus-sallam.com/resumes/maximus-sallam-resume-law-enforcement.pdf)
+
+## Elsewhere
+
+- [ZebraFlux, Inc.](https://zebraflux.com/): The company website.
+- [GitHub](https://github.com/maximus-sallam): Public code repositories.
+- [YouTube](https://youtube.com/@DrMaximusMD5): Footage from pet projects, including video games and 3D modeling.
+
+## Notes
+
+- Research described on this site is summarized at a high level. Unpublished papers, datasets, and methods are private and are not available from this site.
