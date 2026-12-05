@@ -777,7 +777,40 @@
         <article class="research-row reveal"><div class="project-index">03 / Falsifier</div><h3>Causal tests, not persuasive demos</h3><p>Shuffled and deliberately deranged affect-vector controls test whether the language model actually uses the injected state. The frozen-model experiments failed that test, motivating joint from-scratch training.</p></article>
         <article class="research-row reveal"><div class="project-index">04 / Scale path</div><h3>Mac-first before rented compute</h3><p>The current gate is a compact joint run on Apple Silicon. Large rented-GPU training is deferred until the coupling produces measurable behavior at small scale.</p></article>
       </div>
-    </section>
+    <div class="work-subhead"><div class="section-no">Selected technical work</div></div>
+      <div class="project-list">
+        <article class="project reveal">
+          <div class="project-index">01</div>
+          <h3>Native ARM64 AOSP build</h3>
+          <p>Built <code>aosp_cf_arm64_only_phone-userdebug</code> natively on an ARM64 Ubuntu host, then packaged working Cuttlefish device images and a glibc-native host package after resolving a musl-versus-glibc distribution-name collision.</p>
+          <div class="metric"><strong>12m42s</strong><span>clean build</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-index">02</div>
+          <h3>Apple-Silicon LLM optimization</h3>
+          <p>Worked around the MPSGraph INT_MAX tensor limit by chunking the 50,257-token vocabulary projection instead of materializing the full batch-by-sequence logits tensor. A 51.4M-parameter benchmark reached 7,412 tokens per second while another MLX workload shared the GPU.</p>
+          <div class="metric"><strong>7,412</strong><span>tokens / sec</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-index">03</div>
+          <h3>Dual-budget mind experiments</h3>
+          <p>Progressed from a POMDP gridworld through a body-state environment and frozen-8B FiLM probes. A 120-record intervention battery found no causal response to numeric affect injection; failed v4/v5 gists redirected the program toward joint from-scratch training.</p>
+          <div class="metric"><strong>120</strong><span>causal probes</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-index">04</div>
+          <h3>Domain corpus pipeline</h3>
+          <p>Building a provenance-preserving pipeline for acquisition, normalization, exact and MinHash deduplication, decontamination, quality filtering and tokenized mixture staging. The code slice uses Software Heritage identifiers so later licensing filters can be reconstructed.</p>
+          <div class="metric"><strong>100B</strong><span>token target</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-index">05</div>
+          <h3>Production Linux infrastructure</h3>
+          <p>Nine years at Nexcess/Liquid Web, advancing from Tier 1 through Tier 3 to Systems Administrator II across production hosting, incident response, ModSecurity and Python/Bash automation.</p>
+          <div class="metric"><strong>9 yrs</strong><span>production ops</span></div>
+        </article>
+      </div>
+      </section>
 
     <section class="dorothy vd" id="dorothy" data-page="dorothy" aria-labelledby="dorothy-title">
         <div class="meta">02 / Research lineage</div>
@@ -885,39 +918,6 @@
           <div class="story-label">Today</div>
           <div><h3>Service in my own community</h3>
           <p>Alongside the research, I work where I live. I am a commissioned Wayne County Notary Public (September 2026) and run a mobile notary practice across the county. I drive for Uber in the Detroit area, more than 1,000 rides at a 4.96 out of 5.0 rating, and I work as an in-home caregiver for an adult client. At Henry Ford College I completed an Associate in General Studies, magna cum laude, in 2022, and I am finishing an Associate in Applied Science in Computer Information Systems, Cybersecurity.</p></div>
-        </article>
-      </div>
-      <div class="work-subhead"><div class="section-no">Selected technical work</div></div>
-      <div class="project-list">
-        <article class="project reveal">
-          <div class="project-index">01</div>
-          <h3>Native ARM64 AOSP build</h3>
-          <p>Built <code>aosp_cf_arm64_only_phone-userdebug</code> natively on an ARM64 Ubuntu host, then packaged working Cuttlefish device images and a glibc-native host package after resolving a musl-versus-glibc distribution-name collision.</p>
-          <div class="metric"><strong>12m42s</strong><span>clean build</span></div>
-        </article>
-        <article class="project reveal">
-          <div class="project-index">02</div>
-          <h3>Apple-Silicon LLM optimization</h3>
-          <p>Worked around the MPSGraph INT_MAX tensor limit by chunking the 50,257-token vocabulary projection instead of materializing the full batch-by-sequence logits tensor. A 51.4M-parameter benchmark reached 7,412 tokens per second while another MLX workload shared the GPU.</p>
-          <div class="metric"><strong>7,412</strong><span>tokens / sec</span></div>
-        </article>
-        <article class="project reveal">
-          <div class="project-index">03</div>
-          <h3>Dual-budget mind experiments</h3>
-          <p>Progressed from a POMDP gridworld through a body-state environment and frozen-8B FiLM probes. A 120-record intervention battery found no causal response to numeric affect injection; failed v4/v5 gists redirected the program toward joint from-scratch training.</p>
-          <div class="metric"><strong>120</strong><span>causal probes</span></div>
-        </article>
-        <article class="project reveal">
-          <div class="project-index">04</div>
-          <h3>Domain corpus pipeline</h3>
-          <p>Building a provenance-preserving pipeline for acquisition, normalization, exact and MinHash deduplication, decontamination, quality filtering and tokenized mixture staging. The code slice uses Software Heritage identifiers so later licensing filters can be reconstructed.</p>
-          <div class="metric"><strong>100B</strong><span>token target</span></div>
-        </article>
-        <article class="project reveal">
-          <div class="project-index">05</div>
-          <h3>Production Linux infrastructure</h3>
-          <p>Nine years at Nexcess/Liquid Web, advancing from Tier 1 through Tier 3 to Systems Administrator II across production hosting, incident response, ModSecurity and Python/Bash automation.</p>
-          <div class="metric"><strong>9 yrs</strong><span>production ops</span></div>
         </article>
       </div>
       <div class="work-subhead"><div class="section-no">Resumes</div></div>
