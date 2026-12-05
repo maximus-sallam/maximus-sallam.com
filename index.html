@@ -232,8 +232,16 @@
     }
     .section-head .lede { max-width: 720px; margin: 20px 0 0; color: var(--muted); font-size: 21px; }
 
-    .zebra-figure { margin:0; padding:10px clamp(24px,7vw,110px) clamp(50px,7vw,80px); }
-    .zebra-figure img { display:block; width:min(520px,100%); height:auto; }
+    .zf-hero { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr); margin:clamp(28px,5vw,64px) clamp(16px,4vw,60px) clamp(56px,8vw,100px); background:var(--dark); color:#fff; box-shadow:0 24px 70px var(--shadow); }
+    .zf-hero .section-head { display:block; padding:clamp(34px,6vw,84px); }
+    .zf-hero .section-no { color:#ff665a; margin-bottom:26px; }
+    .zf-hero h2 { color:#fff; }
+    .zf-hero .lede { color:#c2bfb7; }
+    .zebra-wrap img { filter:grayscale(100%) contrast(1.05); }
+    @media (max-width: 900px) {
+      .zf-hero { grid-template-columns:1fr; margin-left:0; margin-right:0; box-shadow:none; }
+      .zebra-wrap { min-height:52svh; order:-1; }
+    }
     .zf-feature {
       margin: 0 clamp(16px, 4vw, 60px) clamp(90px, 12vw, 160px);
       display: grid;
@@ -680,14 +688,16 @@
     </section>
 
     <section id="zebraflux" data-page="zebraflux" aria-labelledby="zebraflux-title">
-      <header class="section-head reveal">
-        <div class="section-no">The company</div>
-        <div>
-          <h2 id="zebraflux-title">ZebraFlux, Inc.</h2>
-          <p class="lede">A veteran-owned AI research company based in Michigan. Research and production under one roof: the research program builds the ZebraFlux AI Character Engine, and the services practice applies the same engineering discipline to software and security work for government and business.</p>
-        </div>
-      </header>
-      <figure class="zebra-figure reveal"><img src="images/zebra-portrait.jpg" alt="Black-and-white zebra portrait used by Maximus Sallam on GitHub"></figure>
+      <div class="zf-hero reveal">
+        <header class="section-head">
+          <div class="section-no">The company</div>
+          <div>
+            <h2 id="zebraflux-title">ZebraFlux, Inc.</h2>
+            <p class="lede">A veteran-owned AI research company based in Michigan. Research and production under one roof: the research program builds the ZebraFlux AI Character Engine, and the services practice applies the same engineering discipline to software and security work for government and business.</p>
+          </div>
+        </header>
+        <div class="portrait-wrap zebra-wrap"><img src="images/zebra-portrait.jpg" alt="Black-and-white zebra portrait used by Maximus Sallam on GitHub"><p class="portrait-label">The namesake</p></div>
+      </div>
 
       <article class="zf-feature reveal">
         <div class="zf-brand">
