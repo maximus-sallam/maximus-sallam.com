@@ -20,8 +20,12 @@
 <meta name="twitter:title" content="Maximus Sallam | Systems, Robotics & Machine Intelligence" />
 <meta name="twitter:description" content="The work of Maximus Sallam: systems engineering, robotics, machine intelligence, and ZebraFlux." />
 <meta name="twitter:image" content="https://maximus-sallam.com/images/maximus-sallam-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap"></noscript>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
 
     :root {
       color-scheme: light dark;
@@ -664,7 +668,7 @@
         </div>
       </div>
       <div class="portrait-wrap">
-        <img fetchpriority="high" src="images/maximus-sallam-portrait.jpg" alt="Formal portrait of Maximus Sallam in a dark suit and tie, with the flag of the United States behind him">
+        <img fetchpriority="high" src="images/maximus-sallam-portrait.jpg" srcset="images/maximus-sallam-portrait-480.jpg 480w, images/maximus-sallam-portrait-721.jpg 721w, images/maximus-sallam-portrait.jpg 1086w" sizes="(max-width: 900px) 100vw, 721px" alt="Formal portrait of Maximus Sallam in a dark suit and tie, with the flag of the United States behind him">
         <p class="portrait-label">Dearborn Heights · 2026</p>
       </div>
     </section>
@@ -1130,10 +1134,21 @@
         return routes.indexOf(candidate) > -1 ? candidate : 'overview';
       }
 
+      var progressMax = 0;
+      var progressTicking = false;
+      function measureProgress() {
+        progressMax = document.documentElement.scrollHeight - window.innerHeight;
+      }
       function updateProgress() {
-        var max = document.documentElement.scrollHeight - window.innerHeight;
-        var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        var pct = progressMax > 0 ? (window.scrollY / progressMax) * 100 : 0;
         progress.style.width = Math.min(100, Math.max(0, pct)) + '%';
+        progressTicking = false;
+      }
+      function onScroll() {
+        if (!progressTicking) {
+          progressTicking = true;
+          window.requestAnimationFrame(updateProgress);
+        }
       }
 
       function renderRoute(shouldFocus) {
@@ -1153,11 +1168,13 @@
         navToggle.setAttribute('aria-expanded', 'false');
         if (route !== currentRoute) window.scrollTo(0, 0);
         currentRoute = route;
+        measureProgress();
         updateProgress();
         if (shouldFocus) document.getElementById('main').focus({ preventScroll: true });
       }
 
-      window.addEventListener('scroll', updateProgress, { passive: true });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', function () { measureProgress(); updateProgress(); });
       window.addEventListener('hashchange', function () { renderRoute(true); });
       navToggle.addEventListener('click', function () {
         var open = navLinks.classList.toggle('open');
@@ -1269,7 +1286,7 @@
     })();
   </script>
   <a href="https://www.abuseipdb.com/user/157586" title="AbuseIPDB is an IP address blacklist for webmasters and sysadmins to report IP addresses engaging in abusive behavior on their networks">
-  <img src="https://www.abuseipdb.com/contributor/157586.svg" alt="AbuseIPDB Contributor Badge" style="width: 382px;border-radius: 5px;border-top: 5px solid #058403;border-right: 5px solid #111;border-bottom: 5px solid #111;border-left: 5px solid #058403;padding: 5px;background: #A020F0 linear-gradient(rgba(255,255,255,0), rgba(255,255,255,.3) 50%, rgba(0,0,0,.2) 51%, rgba(0,0,0,0));padding: 5px;">
+  <img width="400" height="100" src="https://www.abuseipdb.com/contributor/157586.svg" alt="AbuseIPDB Contributor Badge" style="width: 382px;border-radius: 5px;border-top: 5px solid #058403;border-right: 5px solid #111;border-bottom: 5px solid #111;border-left: 5px solid #058403;padding: 5px;background: #A020F0 linear-gradient(rgba(255,255,255,0), rgba(255,255,255,.3) 50%, rgba(0,0,0,.2) 51%, rgba(0,0,0,0));padding: 5px;">
   </a>
 <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a653a3d8e9992baa',t:'MTc5NjQ3OTg4Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a653a3d8e9992baa',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
