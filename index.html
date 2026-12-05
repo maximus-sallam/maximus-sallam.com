@@ -186,6 +186,7 @@
     .hero-intro { margin: 0; color: #d8d5cd; font-size: clamp(19px, 1.6vw, 25px); line-height: 1.35; }
     .portrait-wrap { position: relative; min-height: 100%; overflow: hidden; background: #1b1b19; }
     .portrait-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: 52% center; filter: contrast(1.05); }
+    .portrait-wrap picture { display:block; width:100%; height:100%; }
     .portrait-wrap::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, #0c0c0b 0%, transparent 24%), linear-gradient(0deg, rgba(0,0,0,.45), transparent 45%); }
     .portrait-label {
       position: absolute;
@@ -668,7 +669,7 @@
         </div>
       </div>
       <div class="portrait-wrap">
-        <img fetchpriority="high" src="images/maximus-sallam-portrait.jpg" srcset="images/maximus-sallam-portrait-480.jpg 480w, images/maximus-sallam-portrait-721.jpg 721w, images/maximus-sallam-portrait.jpg 1086w" sizes="(max-width: 900px) 100vw, 721px" alt="Formal portrait of Maximus Sallam in a dark suit and tie, with the flag of the United States behind him">
+        <picture><source type="image/webp" srcset="images/maximus-sallam-portrait-480.webp 480w, images/maximus-sallam-portrait-721.webp 721w, images/maximus-sallam-portrait.webp 1086w" sizes="(max-width: 900px) 100vw, 721px"><img fetchpriority="high" width="1086" height="1448" src="images/maximus-sallam-portrait.jpg" srcset="images/maximus-sallam-portrait-480.jpg 480w, images/maximus-sallam-portrait-721.jpg 721w, images/maximus-sallam-portrait.jpg 1086w" sizes="(max-width: 900px) 100vw, 721px" alt="Formal portrait of Maximus Sallam in a dark suit and tie, with the flag of the United States behind him"></picture>
         <p class="portrait-label">Dearborn Heights · 2026</p>
       </div>
     </section>
@@ -721,7 +722,7 @@
             <p class="lede">A veteran-owned AI research company based in Michigan. Research and production under one roof: the research program builds the ZebraFlux AI Character Engine, and the services practice applies the same engineering discipline to software and security work for government and business.</p>
           </div>
         </header>
-        <div class="portrait-wrap zebra-wrap"><img src="images/zebra-portrait.jpg" alt="Black-and-white zebra portrait used by Maximus Sallam on GitHub"><p class="portrait-label">The namesake</p></div>
+        <div class="portrait-wrap zebra-wrap"><picture><source type="image/webp" srcset="images/zebra-portrait.webp"><img width="460" height="460" src="images/zebra-portrait.jpg" alt="Black-and-white zebra portrait used by Maximus Sallam on GitHub"></picture><p class="portrait-label">The namesake</p></div>
       </div>
 
       
@@ -749,7 +750,7 @@
       <article class="zf-feature reveal">
         <div class="zf-brand">
           <div>
-            <img class="zf-mark" src="images/zebraflux-brush-stroke-z-mark.png" alt="ZebraFlux brush-stroke Z mark" />
+            <img width="540" height="543" class="zf-mark" src="images/zebraflux-brush-stroke-z-mark.png" alt="ZebraFlux brush-stroke Z mark" />
             <h3>ZebraFlux AI Character Engine</h3>
             <p>A dual-budget architecture for emotionally continuous virtual characters and companions.</p>
           </div>
@@ -780,7 +781,7 @@
     <article class="zf-feature reveal">
         <div class="zf-brand">
           <div>
-            <img class="zf-mark" src="images/zebraflux-logo-official.png" alt="ZebraFlux brush-stroke Z logo">
+            <img width="540" height="543" class="zf-mark" src="images/zebraflux-logo-official.png" alt="ZebraFlux brush-stroke Z logo">
             <h3>ZebraFlux</h3>
             <p>Real-time AI characters. Serious software engineering.</p>
           </div>
@@ -887,7 +888,7 @@
           <figure><img src="images/dorothy-s-assembled-eye-and-mouth-mechanism-fron.jpg" alt="Dorothy's assembled eye and mouth mechanism, front view" /><figcaption>Assembled mechanism / front</figcaption></figure>
           <div><div class="meta">M2 · 2021</div><h3>The hardware</h3><p>3D-printed eye and mouth mechanisms articulated by 16 servos, driven by two Arduino controllers through dual Adafruit PWM drivers and run from a Raspberry Pi 4.</p><div class="meta" style="margin-top:34px">M3 · Current</div><h3>The mind</h3><p>A from-scratch research program testing whether self-awareness can emerge from coupling two evaluators that share a situation but run at different compute budgets.</p></div>
         </div>
-        <div class="vd-sec ctr"><div class="meta">In motion</div><h3>Dorothy, working</h3><div class="vd-vids"><figure class="video-cell"><a href="https://www.youtube.com/shorts/ogsX47XnDJQ" target="_blank" rel="noopener" aria-label="Watch Dorothy in motion on YouTube"><img src="https://i.ytimg.com/vi/ogsX47XnDJQ/hqdefault.jpg" alt="Video still of Dorothy in motion" loading="lazy" /><span class="play-badge"><svg viewBox="0 0 68 48" aria-hidden="true"><path fill="#f03" d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55 0 34 0 34 0S13 0 7.5 1.7a8.5 8.5 0 0 0-6 6A89 89 0 0 0 0 24a89 89 0 0 0 1.5 16.3 8.5 8.5 0 0 0 6 6C13 48 34 48 34 48s21 0 26.5-1.7a8.5 8.5 0 0 0 6-6A89 89 0 0 0 68 24a89 89 0 0 0-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg></span></a><figcaption>Dorothy in motion: YouTube Short</figcaption></figure><figure class="video-cell"><a href="https://www.youtube.com/shorts/VslJXpXyuzk" target="_blank" rel="noopener" aria-label="Watch Hello Joe. My Name is Dorothy and I am a Robot on YouTube"><img src="https://i.ytimg.com/vi/VslJXpXyuzk/hqdefault.jpg" alt="Video still of Dorothy speaking" loading="lazy" /><span class="play-badge"><svg viewBox="0 0 68 48" aria-hidden="true"><path fill="#f03" d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55 0 34 0 34 0S13 0 7.5 1.7a8.5 8.5 0 0 0-6 6A89 89 0 0 0 0 24a89 89 0 0 0 1.5 16.3 8.5 8.5 0 0 0 6 6C13 48 34 48 34 48s21 0 26.5-1.7a8.5 8.5 0 0 0 6-6A89 89 0 0 0 68 24a89 89 0 0 0-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg></span></a><figcaption>“Hello Joe. My Name is Dorothy and I am a Robot”: speech synthesis &amp; mouth articulation test</figcaption></figure></div></div>
+        <div class="vd-sec ctr"><div class="meta">In motion</div><h3>Dorothy, working</h3><div class="vd-vids"><figure class="video-cell"><a href="https://www.youtube.com/shorts/ogsX47XnDJQ" target="_blank" rel="noopener" aria-label="Watch Dorothy in motion on YouTube"><img width="480" height="360" src="https://i.ytimg.com/vi/ogsX47XnDJQ/hqdefault.jpg" alt="Video still of Dorothy in motion" loading="lazy" /><span class="play-badge"><svg viewBox="0 0 68 48" aria-hidden="true"><path fill="#f03" d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55 0 34 0 34 0S13 0 7.5 1.7a8.5 8.5 0 0 0-6 6A89 89 0 0 0 0 24a89 89 0 0 0 1.5 16.3 8.5 8.5 0 0 0 6 6C13 48 34 48 34 48s21 0 26.5-1.7a8.5 8.5 0 0 0 6-6A89 89 0 0 0 68 24a89 89 0 0 0-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg></span></a><figcaption>Dorothy in motion: YouTube Short</figcaption></figure><figure class="video-cell"><a href="https://www.youtube.com/shorts/VslJXpXyuzk" target="_blank" rel="noopener" aria-label="Watch Hello Joe. My Name is Dorothy and I am a Robot on YouTube"><img width="480" height="360" src="https://i.ytimg.com/vi/VslJXpXyuzk/hqdefault.jpg" alt="Video still of Dorothy speaking" loading="lazy" /><span class="play-badge"><svg viewBox="0 0 68 48" aria-hidden="true"><path fill="#f03" d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55 0 34 0 34 0S13 0 7.5 1.7a8.5 8.5 0 0 0-6 6A89 89 0 0 0 0 24a89 89 0 0 0 1.5 16.3 8.5 8.5 0 0 0 6 6C13 48 34 48 34 48s21 0 26.5-1.7a8.5 8.5 0 0 0 6-6A89 89 0 0 0 68 24a89 89 0 0 0-1.5-16.3z"/><path fill="#fff" d="M45 24 27 14v20z"/></svg></span></a><figcaption>“Hello Joe. My Name is Dorothy and I am a Robot”: speech synthesis &amp; mouth articulation test</figcaption></figure></div></div>
         <div class="vd-sec"><div class="meta">Photographs</div><h3>The build in photographs</h3>
         <div class="vd-photo-row">
           <figure><img src="images/dorothy-s-purple-3d-printed-mechanism-during-ass.jpg" alt="Dorothy's purple 3D-printed mechanism during assembly" /><figcaption>Mechanism / assembly</figcaption></figure>
@@ -1168,8 +1169,7 @@
         navToggle.setAttribute('aria-expanded', 'false');
         if (route !== currentRoute) window.scrollTo(0, 0);
         currentRoute = route;
-        measureProgress();
-        updateProgress();
+        window.requestAnimationFrame(function () { measureProgress(); updateProgress(); });
         if (shouldFocus) document.getElementById('main').focus({ preventScroll: true });
       }
 
